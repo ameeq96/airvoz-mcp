@@ -1,0 +1,5 @@
+mcp>=1.26,<2
+pydantic>=2.8,<3
+playwright>=1.51,<2
+regex>=2024.11.6
+filelock>=3.16,<4
